@@ -97,7 +97,7 @@ export function scoreBm25(
       });
     }
 
-    matchedTerms.sort((a, bTerm) => bTerm.contribution - aTerm.contribution);
+    matchedTerms.sort((aTerm, bTerm) => bTerm.contribution - aTerm.contribution);
 
     results.set(chunkId, {
       chunkId,
